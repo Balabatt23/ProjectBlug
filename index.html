@@ -3,56 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Linux - Sistem Operasi Masa Depan</title>
+    <title>Pengenalan Linux - Sistem Operasi Open Source</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            font-family: 'Fira Code', monospace;
-        }
-        body {
-            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="text-gray-100">
-    <!-- Navbar Container -->
+<body class="gradient-bg text-gray-100 min-h-screen">
+    
+    <!-- Load Navbar Component -->
     <div id="navbar-container"></div>
-    
-    <!-- Header Container -->
+
+    <!-- Load Header/Hero Component -->
     <div id="header-container"></div>
-    
-    <!-- Sejarah Container -->
+
+    <!-- Load Sejarah Component -->
     <div id="sejarah-container"></div>
-    
-    <!-- Distribusi Container -->
-    <div id="distribusi-container"></div>
-    
-    <!-- Kelebihan Container -->
+
+    <!-- Load Distro Component -->
+    <div id="distro-container"></div>
+
+    <!-- Load Kelebihan Component -->
     <div id="kelebihan-container"></div>
-    
-    <!-- Kekurangan Container -->
+
+    <!-- Load Kekurangan Component -->
     <div id="kekurangan-container"></div>
-    
-    <!-- Instalasi Container -->
-    <div id="instalasi-container"></div>
-    
-    <!-- Perintah Container -->
+
+    <!-- Load Panduan Component -->
+    <div id="panduan-container"></div>
+
+    <!-- Load Perintah Component -->
     <div id="perintah-container"></div>
-    
-    <!-- Footer Container -->
+
+    <!-- Load Footer Component -->
     <div id="footer-container"></div>
 
-    <script src="components/navbar.js"></script>
-    <script src="components/header.js"></script>
-    <script src="components/sejarah.js"></script>
-    <script src="components/distribusi.js"></script>
-    <script src="components/kelebihan.js"></script>
-    <script src="components/kekurangan.js"></script>
-    <script src="components/instalasi.js"></script>
-    <script src="components/perintah.js"></script>
-    <script src="components/footer.js"></script>
+    <!-- Load Main JavaScript -->
+    <script src="main.js"></script>
 </body>
 </html>
